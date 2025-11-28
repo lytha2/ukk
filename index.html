@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="navbar">
+            <h1 class="logo">SMK<span> TI</span> PELITA NUSANTARA</h1>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portofolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="darkToggle" class="dark-btn">🌙</button>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+
+            <img src="logo_smkti.png" class="profile-img">
+            <h2>Halo, Saya <span>Khelytha Fajrinia</span></h2>
+            <p class="tagline">Siswi dari SMK TI PELITA NUSANTARA</p>
+            <a href="#portfolio" class="btn-primary">Lihat Portofolio</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+        <h2 class="section-title">Tentang Saya</h2>
+        <p>Halo! Nama saya Khelytha, dan saya adalah seorang siswa di SMK TI Pelita Nusantara.Saya memiliki minat dalam pengembangan web, khususnya dalam menciptakan antarmuka pengguna. Saya suka belajar hal baru untuk meningkatkan keterampilan saya.Dalam portofolio ini, Anda akan menemukan beberapa proyek yang telah saya kerjakan, yang menunjukkan kemampuan saya dalam HTML, CSS, dan JavaScript.</p>
+    </section>
+
+     
+    <section id="portfolio" class="portfolio">
+
+        <div class="grid">
+            <article class="card">
+                <section id="about" class="about">
+    
+            <section id="portfolio" class="portfolio">
+    <h2 class="section-title">Portofolio</h2>
+
+    <div class="grid">
+        <article class="card">
+            
+            <img src="ss.png" class="portfolio-img"> 
+            
+            <h3>Portofolio Siswi</h3>
+            <p>Membuat portofolio tentang diri kita</p>
+        </article>
+
+        <article class="card">
+            
+            <img src="sistem.png" class="portfolio-img"> 
+            
+            <h3>Sistem Input Data</h3>
+            <p>Menginput data dan akan di tampilkan di tabel</p>
+        </article>
+
+        <article class="card">
+            
+            <img src="kakulator.png" class="portfolio-img"> 
+            
+            <h3>Kakulator Barang</h3>
+            <p>Menghitung barang yang di beli</p>
+        </article>
+    </div>
+</section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Hubungi Saya</h2>
+
+        <form id="contactForm" class="contact-form">
+            <label>Nama:</label>
+            <input type="text" id="nama">
+
+            <label>Email:</label>
+            <input type="email" id="email">
+
+            <label>Pesan:</label>
+            <textarea id="pesan"></textarea>
+
+            <button type="submit" class="btn-primary">Kirim</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        © 2025 Portofolio 
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
